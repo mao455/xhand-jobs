@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.lock
+.env
+.env.*
+/sessions/
+/rerun/
+/downloads/
+*.tar.zst
