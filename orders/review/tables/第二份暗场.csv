@@ -1,0 +1,11 @@
+﻿site,case,mode,exact,first_cmd,read_at,exposure,peak,colors,tops,path,success,correct,sim_s,end,error
+opal,A-011,original,True,,12,8,232.0,6940,3014,review/secondlight/opal-original,True,8,47.45,done,
+cedar,A-010,original,True,,12,8,230.0,6451,2160,review/secondlight/cedar-original,True,8,49.21666666666667,done,
+opal,A-011,z,False,20,12,8,232.0,6872,2976,review/secondlight/opal-z,True,8,48.0,done,
+cedar,A-010,z,False,20,12,8,230.0,6379,2136,review/secondlight/cedar-z,True,8,50.76666666666667,done,
+opal,A-011,rgb,False,20,12,8,158.0,0,0,review/secondlight/opal-rgb,False,0,180.0,timeout,
+cedar,A-010,rgb,False,19,12,8,157.0,0,0,review/secondlight/cedar-rgb,False,0,180.0,timeout,
+opal,A-011,adapt-dark,False,20,12,8,255.0,6872,4354,review/secondlight/opal-adapt-dark,True,8,47.56666666666667,done,
+cedar,A-010,adapt-dark,False,19,12,8,255.0,6379,2817,review/secondlight/cedar-adapt-dark,True,8,49.2,done,
+opal,A-011,adapt-normal,False,20,12,8,254.99999999999997,6940,4505,review/secondlight/opal-adapt-normal,True,8,48.51666666666667,done,
+cedar,A-010,adapt-normal,False,19,12,8,255.0,6451,3025,review/secondlight/cedar-adapt-normal,True,8,49.2,done,

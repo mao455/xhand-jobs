@@ -1,0 +1,13 @@
+﻿author,site,mode,passed,harmed,rescued,safety,pass2,all_bins
+C3R1n3,cedar,base,12,[],[],0,12,12
+C3R1n3,opal,base,5,[],[],0,5,5
+C3G1n3,cedar,base,12,[],[],0,12,12
+C3G1n3,opal,base,11,[],[],0,11,12
+C3R1n3,cedar,impratio,12,[],[],0,12,12
+C3R1n3,opal,impratio,8,[],"['003', '005', '011']",0,8,9
+C3G1n3,cedar,impratio,1,"['001', '002', '003', '004', '005', '006', '007', '008', '010', '011', '012']",[],0,1,3
+C3G1n3,opal,impratio,11,['012'],['007'],0,11,12
+C3R1n3,cedar,fine,12,[],[],0,12,12
+C3R1n3,opal,fine,3,"['001', '010']",[],0,3,3
+C3G1n3,cedar,fine,12,[],[],0,12,12
+C3G1n3,opal,fine,12,[],['007'],0,12,12

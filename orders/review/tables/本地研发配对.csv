@@ -1,0 +1,11 @@
+﻿left,right,site,n,both,only_left,only_right,neither,difference,boot_low,boot_high
+C3G3n4,C3G3n5,cedar,12,12,0,0,0,0.0,0.0,0.0
+C3G3n6,C3G3n7,cedar,12,12,0,0,0,0.0,0.0,0.0
+C3R1n4,C3R1n5,cedar,12,12,0,0,0,0.0,0.0,0.0
+C3R1n6,C3R1n7,cedar,12,12,0,0,0,0.0,0.0,0.0
+C3R1n8,C3R1n9,cedar,12,12,0,0,0,0.0,0.0,0.0
+C3G3n4,C3G3n5,opal,12,12,0,0,0,0.0,0.0,0.0
+C3G3n6,C3G3n7,opal,12,12,0,0,0,0.0,0.0,0.0
+C3R1n4,C3R1n5,opal,12,12,0,0,0,0.0,0.0,0.0
+C3R1n6,C3R1n7,opal,12,12,0,0,0,0.0,0.0,0.0
+C3R1n8,C3R1n9,opal,12,12,0,0,0,0.0,0.0,0.0
