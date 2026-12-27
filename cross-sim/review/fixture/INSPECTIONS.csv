@@ -1,0 +1,29 @@
+项目,版本,测量或观察,判读,依据与限制,证据
+接口与静置,两版,1200 Hz且每拍20步及0.5 s静置,符合抽检,19位home及独立自由体与时间检查,evidence/checks.csv
+已知物投影,cedar,每眼每单标记IoU不低于0.999905,边界微差,J2共7个应见标记点偏差且复验仍见,evidence/eyes.csv
+已知物投影,opal,每眼每单标记IoU为1,符合抽检,仅覆盖被测装填与姿态,evidence/eyes.csv
+轴向距离,cedar,初检眼0和1的RMS为0.861和0.849 mm,符合抽检,同色核心区且不含缺测,evidence/eyes.csv
+轴向距离,opal,初检眼0和1的RMS为0.851和0.849 mm,符合抽检,同色核心区且不含缺测,evidence/eyes.csv
+遮挡与RGB深度配准,两版,250与365 mm前后册有效重叠误判为0,符合抽检,移开前册后厚度门限复核有效像素错配为0,evidence/edges.csv
+中分深度误报,opal,复验眼0边缘6点为灰色且306至307 mm,已区分,均对应转接件像素且超出前册深度范围,evidence/edges.csv
+手部与机身,两版,独立网格预测核心区为灰色且手部初检绝对中位误差小于0.7 mm,可见,手部与转接件分开统计,evidence/visual.csv
+转接件可视面,cedar,眼1两姿态绝对中位误差0.62与0.62 mm,符合可视面参考,模型射线命中几何可与可视面不同,evidence/cedar_mount.csv
+转接件可视面,opal,眼1两姿态绝对中位误差22.68与15.36 mm,可复现偏差,与模型几何近表面更接近且连杆位置吻合,evidence/opal_mount.csv
+裁判字段,两版,16份非物理字段对照输出逐字节一致,未发现,有限黑箱检验不能排除隐蔽通道,evidence/checks.csv
+确定性与状态,两版,同态同帧同种子一致且主模型积分状态无变化,符合抽检,不含内部缓存,evidence/checks.csv
+J1平抽,cedar,常规及带脊平均阻力0.971与0.994 N,符合参考范围,区间冲量法,evidence/impulse.csv
+J1平抽,opal,常规及带脊平均阻力0.966与1.068 N,符合参考范围,带脊款相对名义值高8.36%,evidence/impulse.csv
+J1施力高度与邻册,两版,低位平抽分离且质心加载先倾至55度和邻册位移均小于0.001 mm,高度敏感,无邻件接触工况,evidence/checks.csv
+J2过口和落杯,两版,16次第6拍过口且终态满足局部稳定,符合抽检,净边界内外1 mm区分直落与碰沿翻入,evidence/checks.csv
+J2圆冠惯量,opal,变款单件与均匀椭球参考差0.242%,未定为缺陷,与均匀等效球吻合,evidence/initial/opal/geometry.jsonl
+J3腔体及盘壁,两版,分块长度差14和12 mm且实体并集差0格,符合外缘和腔口,直角壁分块次序不同,evidence/shell.csv
+J3旋锁正反转,两版,释放终点约92.329度且反向可过入口到负49.10度,符合几何行程,相对入口系,evidence/checks.csv
+J3转动阻矩,两版,正反向平均2.874至2.886 mNm,接近四角接触模型,均布面模型约1.559 mNm且无实物阻矩实测,evidence/impulse.csv
+J3轴向保持,两版,锁向及实际旋入峰值4.273至4.290 mm且两侧接触,符合局部保持,未全检撤手,evidence/checks.csv
+J3未锁施力,两版,0与30度拔出且35度抗拉,区分角度与保持,入口半角31.168度且35度不满足锁向,evidence/checks.csv
+J4释放,cedar,相对盘面0.11 mm,解释有歧义,通用0.05 mm另加0.06 mm,evidence/initial/cedar/geometry.jsonl
+J4释放,opal,相对盘面0.06 mm,解释有歧义,净留0.06 mm,evidence/initial/opal/geometry.jsonl
+J4常规圆件,两版,正向盘角36.64度倾覆且首次越界差14.09度,方向及接触敏感,反向越界差约0.04度且未分离驱盘误差,evidence/checks.csv
+J4其余工件,两版,正向移1 mm时35.72至35.97度且倾覆时86.60至91.03度,观察,无围边解析临界角不直接适用,evidence/checks.csv
+解析复核,检具,42项数值比较一致,自检通过,独立于工位观测,numeric.csv
+复跑一致性,两版,27组比对相同,自检通过,排除墙钟与日期及压缩头,reproducibility.csv

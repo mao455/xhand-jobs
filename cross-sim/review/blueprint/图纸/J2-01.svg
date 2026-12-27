@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img" aria-label="料杯与可移除排料模板" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" stroke-linejoin="round"><title>料杯与可移除排料模板</title>
+<defs><pattern id="sec2" patternUnits="userSpaceOnUse" width="10" height="10"><rect width="10" height="10" fill="#dce6ed"/><path d="M-1,1 L1,-1 M0,10 L10,0 M9,11 L11,9" stroke="#8ba1b0" fill="none" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="1680" height="1188" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="36" y="32" width="8" height="62" fill="#006e69" stroke="none" stroke-width="1"/>
+<text x="62.000" y="60.840" text-anchor="start" font-size="26" font-weight="650" fill="#006e69">J2-01</text>
+<text x="62.000" y="89.780" text-anchor="start" font-size="17" font-weight="400" fill="#597084">实物规格校对</text>
+<text x="245.000" y="68.560" text-anchor="start" font-size="34" font-weight="650" fill="#152e44">料杯与可移除排料模板</text>
+<text x="246.000" y="95.120" text-anchor="start" font-size="18" font-weight="400" fill="#597084">红杯中心为局部原点，底面 z = 0。示例取杆 42 × 32 × 68、球冠 R12、壁高 27。俯视中的模板线仅用于摆放。</text>
+<text x="1640.000" y="62.500" text-anchor="end" font-size="25" font-weight="650" fill="#152e44">03 / 08</text>
+<text x="1640.000" y="91.780" text-anchor="end" font-size="17" font-weight="400" fill="#ae481b">A3  横向  ·  供复核</text>
+<path d="M36.000,112.000 L1644.000,112.000" stroke="#152e44" fill="none" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M36.000,1117.000 L1644.000,1117.000" stroke="#152e44" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="38.000" y="1150.780" text-anchor="start" font-size="17" font-weight="400" fill="#597084">实物事实.md §J2  ·  J2.md  ·  lots.py  /  嘴、唇、杆与质量分配见 J2-02</text>
+<text x="1640.000" y="1150.780" text-anchor="end" font-size="17" font-weight="400" fill="#152e44">尺寸 mm  /  质量 g     ·     分图比例不同，以标数为准     ·     设计名义值，未实测</text>
+<rect x="36" y="130" width="898" height="966" fill="#ffffff" stroke="#d4dee4" stroke-width="1.6"/>
+<rect x="37" y="131" width="896" height="43" fill="#f2f6f8" stroke="none" stroke-width="1"/>
+<text x="53.000" y="158.800" text-anchor="start" font-size="20" font-weight="650" fill="#15394e">01   红杯平面  /  俯视</text>
+<text x="919.000" y="157.440" text-anchor="end" font-size="16" font-weight="400" fill="#597084">斜线为壁  ·  +x 导料</text>
+<polygon points="114.760,908.960 775.240,908.960 775.240,315.040 114.760,315.040" fill="#f2f6f8" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="114.760,908.960 775.240,908.960 775.240,898.720 114.760,898.720" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="765.000,898.720 775.240,898.720 775.240,693.920 765.000,693.920" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="775.240,693.920 836.680,693.920 836.680,683.680 775.240,683.680" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="114.760,325.280 775.240,325.280 775.240,315.040 114.760,315.040" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="765.000,530.080 775.240,530.080 775.240,325.280 765.000,325.280" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="775.240,540.320 836.680,540.320 836.680,530.080 775.240,530.080" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="114.760,898.720 125.000,898.720 125.000,325.280 114.760,325.280" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="765.000,693.920 775.240,693.920 775.240,530.080 765.000,530.080" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="775.240,683.680 836.680,683.680 836.680,540.320 775.240,540.320" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<path d="M210.760,870.560 L210.760,353.440" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M366.920,870.560 L366.920,353.440" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M523.080,870.560 L523.080,353.440" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M679.240,870.560 L679.240,353.440" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M140.360,773.280 L749.640,773.280" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<polygon points="157.000,814.240 264.520,814.240 264.520,732.320 157.000,732.320" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="210.76" cy="773.28" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="214.8" y="773.26" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="223.560" y="789.640" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">0</text>
+<polygon points="313.160,814.240 420.680,814.240 420.680,732.320 313.160,732.320" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="366.92" cy="773.28" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="360.95" y="773.26" width="11.94" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="366.920" y="789.640" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">1</text>
+<polygon points="469.320,814.240 576.840,814.240 576.840,732.320 469.320,732.320" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="523.08" cy="773.28" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="514.32" y="773.26" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="523.080" y="789.640" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">2</text>
+<polygon points="625.480,814.240 733.000,814.240 733.000,732.320 625.480,732.320" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="679.24" cy="773.28" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="670.48" y="773.26" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="679.240" y="789.640" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">3</text>
+<path d="M140.360,450.720 L749.640,450.720" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<polygon points="157.000,491.680 264.520,491.680 264.520,409.760 157.000,409.760" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="210.76" cy="450.72" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="214.8" y="450.7" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="223.560" y="467.080" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">4</text>
+<polygon points="313.160,491.680 420.680,491.680 420.680,409.760 313.160,409.760" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="366.92" cy="450.72" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="358.16" y="450.7" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="366.920" y="467.080" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">5</text>
+<polygon points="469.320,491.680 576.840,491.680 576.840,409.760 469.320,409.760" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="523.08" cy="450.72" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="514.32" y="450.7" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="523.080" y="467.080" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">6</text>
+<polygon points="625.480,491.680 733.000,491.680 733.000,409.760 625.480,409.760" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="679.24" cy="450.72" rx="30.72" ry="30.72" fill="#ffffff" stroke="#006e69" stroke-width="2"/>
+<rect x="670.48" y="450.7" width="17.52" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="679.240" y="467.080" text-anchor="middle" font-size="18" font-weight="400" fill="#006e69">7</text>
+<path d="M99.400,612.000 L862.280,612.000" stroke="#ae481b" fill="none" stroke-width="1.75" stroke-dasharray="16 5 3 5"/>
+<path d="M99.400,636.000 L99.400,612.000" stroke="#ae481b" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="99.400,612.000 102.920,623.000 95.880,623.000" fill="#ae481b" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="90.96" y="639.31" width="16.88" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="99.400" y="654.780" text-anchor="middle" font-size="17" font-weight="650" fill="#ae481b">A</text>
+<path d="M862.280,636.000 L862.280,612.000" stroke="#ae481b" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="862.280,612.000 865.800,623.000 858.760,623.000" fill="#ae481b" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="853.84" y="639.31" width="16.88" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="862.280" y="654.780" text-anchor="middle" font-size="17" font-weight="650" fill="#ae481b">A</text>
+<path d="M210.760,932.000 L210.760,292.000" stroke="#ae481b" fill="none" stroke-width="1.75" stroke-dasharray="16 5 3 5"/>
+<path d="M235.760,932.000 L210.760,932.000" stroke="#ae481b" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="210.760,932.000 221.760,928.480 221.760,935.520" fill="#ae481b" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="238.76" y="922.31" width="16.88" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="241.760" y="937.780" text-anchor="start" font-size="17" font-weight="650" fill="#ae481b">B</text>
+<path d="M235.760,292.000 L210.760,292.000" stroke="#ae481b" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="210.760,292.000 221.760,288.480 221.760,295.520" fill="#ae481b" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="238.76" y="282.31" width="16.88" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="241.760" y="297.780" text-anchor="start" font-size="17" font-weight="650" fill="#ae481b">B</text>
+<path d="M114.760,312.040 L114.760,229.680" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M775.240,312.040 L775.240,229.680" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M114.760,235.680 L775.240,235.680" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="114.760,235.680 123.760,232.800 123.760,238.560" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="775.240,235.680 766.240,238.560 766.240,232.800" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="412.75" y="211.42" width="64.5" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="445.000" y="227.800" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">258 外</text>
+<path d="M125.000,901.720 L125.000,986.640" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M765.000,901.720 L765.000,986.640" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M125.000,980.640 L765.000,980.640" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="125.000,980.640 134.000,977.760 134.000,983.520" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="765.000,980.640 756.000,983.520 756.000,977.760" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="412.75" y="956.38" width="64.5" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="445.000" y="972.760" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">250 内</text>
+<path d="M122.000,325.280 L78.040,325.280" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M122.000,898.720 L78.040,898.720" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M84.040,325.280 L84.040,898.720" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="84.040,325.280 86.920,334.280 81.160,334.280" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="84.040,898.720 81.160,889.720 86.920,889.720" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="38.48" y="566.74" width="40.56" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="76.040" y="583.120" text-anchor="end" font-size="18" font-weight="650" fill="#597084">224</text>
+<path d="M366.920,447.720 L366.920,362.800" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M523.080,447.720 L523.080,362.800" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M366.920,368.800 L523.080,368.800" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="366.920,368.800 375.920,365.920 375.920,371.680" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="523.080,368.800 514.080,371.680 514.080,365.920" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="433.27" y="344.54" width="23.46" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="445.000" y="360.920" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">61</text>
+<path d="M369.920,450.720 L451.000,450.720" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M369.920,773.280 L451.000,773.280" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M445.000,450.720 L445.000,773.280" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="445.000,450.720 447.880,459.720 442.120,459.720" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="445.000,773.280 442.120,764.280 447.880,764.280" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="450.0" y="541.74" width="34.98" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="453.000" y="558.120" text-anchor="start" font-size="18" font-weight="650" fill="#597084">126</text>
+<path d="M839.680,530.080 L893.880,530.080" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M839.680,693.920 L893.880,693.920" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M887.880,530.080 L887.880,693.920" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="887.880,530.080 890.760,539.080 885.000,539.080" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="887.880,693.920 885.000,684.920 890.760,684.920" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="892.88" y="601.74" width="29.04" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="895.880" y="618.120" text-anchor="start" font-size="18" font-weight="650" fill="#597084">64</text>
+<path d="M137.800,284.320 L166.800,284.320" stroke="#006e69" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="166.800,284.320 155.800,287.840 155.800,280.800" fill="#006e69" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<path d="M137.800,284.320 L137.800,255.320" stroke="#006e69" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="137.800,255.320 141.320,266.320 134.280,266.320" fill="#006e69" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<text x="173.800" y="290.100" text-anchor="start" font-size="17" font-weight="400" fill="#006e69">+x</text>
+<text x="137.800" y="248.100" text-anchor="middle" font-size="17" font-weight="400" fill="#006e69">+y</text>
+<text x="60.000" y="1047.120" text-anchor="start" font-size="18" font-weight="400" fill="#152e44">杆中心 x = (列号 − 1.5) × 61，y = (行号 − 0.5) × 126，编号从 0 起。</text>
+<text x="60.000" y="1079.120" text-anchor="start" font-size="18" font-weight="400" fill="#ae481b">每杆各轴偏差 ±2，绕 z 偏角 ±0.035 rad。模板摆好即撤，杯内不留隔板。</text>
+<rect x="950" y="130" width="694" height="422" fill="#ffffff" stroke="#d4dee4" stroke-width="1.6"/>
+<rect x="951" y="131" width="692" height="43" fill="#f2f6f8" stroke="none" stroke-width="1"/>
+<text x="967.000" y="158.800" text-anchor="start" font-size="20" font-weight="650" fill="#15394e">02   蓝杯与绿杯  /  共用尺寸</text>
+<text x="1629.000" y="157.440" text-anchor="end" font-size="16" font-weight="400" fill="#597084">各 266 g</text>
+<polygon points="1113.200,501.400 1482.800,501.400 1482.800,232.600 1113.200,232.600" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1119.920,494.680 1476.080,494.680 1476.080,239.320 1119.920,239.320" fill="#f2f6f8" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1099.760,367.000 L1496.240,367.000" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M1298.000,509.800 L1298.000,224.200" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<ellipse cx="1298.0" cy="367.0" rx="4.5" ry="4.5" fill="#ae481b" stroke="#ffffff" stroke-width="1"/>
+<path d="M1113.200,229.600 L1113.200,199.720" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1482.800,229.600 L1482.800,199.720" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1113.200,205.720 L1482.800,205.720" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1113.200,205.720 1122.200,202.840 1122.200,208.600" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1482.800,205.720 1473.800,208.600 1473.800,202.840" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1265.75" y="181.46" width="64.5" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1298.000" y="197.840" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">220 外</text>
+<path d="M1119.920,497.680 L1119.920,539.320" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1476.080,497.680 L1476.080,539.320" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1119.920,533.320 L1476.080,533.320" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1119.920,533.320 1128.920,530.440 1128.920,536.200" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1476.080,533.320 1467.080,536.200 1467.080,530.440" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1268.54" y="509.06" width="58.92" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1298.000" y="525.440" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">212 内</text>
+<path d="M1116.920,239.320 L1071.920,239.320" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1116.920,494.680 L1071.920,494.680" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1077.920,239.320 L1077.920,494.680" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1077.920,239.320 1080.800,248.320 1075.040,248.320" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1077.920,494.680 1075.040,485.680 1080.800,485.680" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1037.94" y="356.74" width="34.98" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1069.920" y="373.120" text-anchor="end" font-size="18" font-weight="650" fill="#597084">152</text>
+<path d="M1485.800,232.600 L1522.400,232.600" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1485.800,501.400 L1522.400,501.400" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1516.400,232.600 L1516.400,501.400" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1516.400,232.600 1519.280,241.600 1513.520,241.600" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1516.400,501.400 1513.520,492.400 1519.280,492.400" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1521.4" y="356.74" width="34.98" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1524.400" y="373.120" text-anchor="start" font-size="18" font-weight="650" fill="#597084">160</text>
+<path d="M1479.440,274.600 L1536.560,237.640" stroke="#ae481b" fill="none" stroke-width="1.6" stroke-dasharray="none"/>
+<ellipse cx="1479.44" cy="274.6" rx="3.6" ry="3.6" fill="#ae481b" stroke="#ffffff" stroke-width="1"/>
+<rect x="1539.56" y="227.95" width="39.49" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1542.560" y="243.420" text-anchor="start" font-size="17" font-weight="400" fill="#ae481b">壁 4</text>
+<rect x="950" y="568" width="694" height="250" fill="#ffffff" stroke="#d4dee4" stroke-width="1.6"/>
+<rect x="951" y="569" width="692" height="43" fill="#f2f6f8" stroke="none" stroke-width="1"/>
+<text x="967.000" y="596.800" text-anchor="start" font-size="20" font-weight="650" fill="#15394e">03   A–A  沿嘴中心  /  x–z</text>
+<text x="1629.000" y="595.440" text-anchor="end" font-size="16" font-weight="400" fill="#597084">红杯 331 g</text>
+<polygon points="1004.320,774.000 1499.680,774.000 1499.680,764.400 1004.320,764.400" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1004.320,764.400 1012.000,764.400 1012.000,712.560 1004.320,712.560" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1492.000,764.400 1499.680,764.400 1499.680,741.360 1492.000,741.360" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1499.680,749.040 1545.760,749.040 1545.760,741.360 1499.680,741.360" fill="#ffe2bd" stroke="#ae481b" stroke-width="2" stroke-dasharray="none"/>
+<path d="M979.360,774.000 L1570.720,774.000" stroke="#152e44" fill="none" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1001.320,712.560 L982.960,712.560" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1001.320,764.400 L982.960,764.400" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M988.960,712.560 L988.960,764.400" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="988.960,712.560 991.840,721.560 986.080,721.560" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="988.960,764.400 986.080,755.400 991.840,755.400" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="954.92" y="728.22" width="29.04" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="980.960" y="744.600" text-anchor="end" font-size="18" font-weight="650" fill="#597084">27</text>
+<path d="M1012.000,709.560 L1012.000,656.640" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1492.000,709.560 L1492.000,656.640" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1012.000,662.640 L1492.000,662.640" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1012.000,662.640 1021.000,659.760 1021.000,665.520" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1492.000,662.640 1483.000,665.520 1483.000,659.760" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1198.78" y="638.38" width="106.44" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1252.000" y="654.760" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">250  内净长</text>
+<path d="M1152.160,770.160 L1190.560,712.560" stroke="#ae481b" fill="none" stroke-width="1.6" stroke-dasharray="none"/>
+<ellipse cx="1152.16" cy="770.16" rx="3.6" ry="3.6" fill="#ae481b" stroke="#ffffff" stroke-width="1"/>
+<rect x="1193.56" y="702.87" width="39.49" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1196.560" y="718.340" text-anchor="start" font-size="17" font-weight="400" fill="#ae481b">底 5</text>
+<path d="M1513.120,745.200 L1526.560,679.920" stroke="#ae481b" fill="none" stroke-width="1.6" stroke-dasharray="none"/>
+<ellipse cx="1513.12" cy="745.2" rx="3.6" ry="3.6" fill="#ae481b" stroke="#ffffff" stroke-width="1"/>
+<rect x="1529.56" y="670.23" width="23" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1532.560" y="685.700" text-anchor="start" font-size="17" font-weight="400" fill="#ae481b">嘴</text>
+<rect x="1144.08" y="791.19" width="246.55" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1267.360" y="806.660" text-anchor="middle" font-size="17" font-weight="400" fill="#597084">内底 z = 5，嘴顶与槛顶 z = 17</text>
+<rect x="950" y="834" width="694" height="262" fill="#ffffff" stroke="#d4dee4" stroke-width="1.6"/>
+<rect x="951" y="835" width="692" height="43" fill="#f2f6f8" stroke="none" stroke-width="1"/>
+<text x="967.000" y="862.800" text-anchor="start" font-size="20" font-weight="650" fill="#15394e">04   B–B  过第 0、4 杆  /  y–z</text>
+<text x="1629.000" y="861.440" text-anchor="end" font-size="16" font-weight="400" fill="#597084">从 +x 侧看</text>
+<polygon points="1098.600,1051.000 1481.400,1051.000 1481.400,1042.750 1098.600,1042.750" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1098.600,1042.750 1105.200,1042.750 1105.200,998.200 1098.600,998.200" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="1186.05" cy="930.55" rx="19.799999999999997" ry="19.799999999999997" fill="#ffe2bd" stroke="#ae481b" stroke-width="2"/>
+<polygon points="1159.650,1042.750 1212.450,1042.750 1212.450,930.550 1159.650,930.550" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1186.050,1051.000 L1186.050,900.850" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<polygon points="1474.800,1042.750 1481.400,1042.750 1481.400,998.200 1474.800,998.200" fill="url(#sec2)" stroke="#152e44" stroke-width="2" stroke-dasharray="none"/>
+<ellipse cx="1393.95" cy="930.55" rx="19.799999999999997" ry="19.799999999999997" fill="#ffe2bd" stroke="#ae481b" stroke-width="2"/>
+<polygon points="1367.550,1042.750 1420.350,1042.750 1420.350,930.550 1367.550,930.550" fill="#c3ece6" stroke="#006e69" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1393.950,1051.000 L1393.950,900.850" stroke="#597084" fill="none" stroke-width="1.3" stroke-dasharray="13 4 2 4"/>
+<path d="M1186.050,933.550 L1186.050,971.200" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1393.950,933.550 L1393.950,971.200" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1186.050,965.200 L1393.950,965.200" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1186.050,965.200 1195.050,962.320 1195.050,968.080" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1393.950,965.200 1384.950,968.080 1384.950,962.320" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1272.51" y="940.94" width="34.98" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1290.000" y="957.320" text-anchor="middle" font-size="18" font-weight="650" fill="#597084">126</text>
+<path d="M1095.600,998.200 L1057.950,998.200" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1095.600,1051.000 L1057.950,1051.000" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1063.950,998.200 L1063.950,1051.000" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1063.950,998.200 1066.830,1007.200 1061.070,1007.200" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1063.950,1051.000 1061.070,1042.000 1066.830,1042.000" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1029.91" y="1014.34" width="29.04" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1055.950" y="1030.720" text-anchor="end" font-size="18" font-weight="650" fill="#597084">32</text>
+<path d="M1396.950,910.750 L1531.950,910.750" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1396.950,1042.750 L1531.950,1042.750" stroke="#597084" fill="none" stroke-width="1.15" stroke-dasharray="none"/>
+<path d="M1525.950,910.750 L1525.950,1042.750" stroke="#597084" fill="none" stroke-width="1.45" stroke-dasharray="none"/>
+<polygon points="1525.950,910.750 1528.830,919.750 1523.070,919.750" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="1525.950,1042.750 1523.070,1033.750 1528.830,1033.750" fill="#597084" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<rect x="1530.95" y="966.49" width="29.04" height="20.52" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1533.950" y="982.870" text-anchor="start" font-size="18" font-weight="650" fill="#597084">80</text>
+<rect x="1159.5" y="1066.06" width="261" height="19.38" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="1290.000" y="1081.530" text-anchor="middle" font-size="17" font-weight="400" fill="#597084">底板全幅至外壁，杆直立接触内底</text>
+</svg>
