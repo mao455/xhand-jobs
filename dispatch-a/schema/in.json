@@ -1,0 +1,384 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "calibration_k": {
+      "enum": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    "candidates": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "applicability_claims": {
+            "const": []
+          },
+          "evidence": {
+            "additionalProperties": false,
+            "properties": {
+              "cases": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "elapsed_s": {
+                      "maximum": 180.001,
+                      "minimum": 0,
+                      "type": "number"
+                    },
+                    "features": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "neighbor_gap_p10_mm": {
+                          "maximum": 500,
+                          "minimum": 0,
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "pile_height_p90_mm": {
+                          "maximum": 500,
+                          "minimum": 0,
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "valid_depth_fraction": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "visible_count_est": {
+                          "maximum": 64,
+                          "minimum": 0,
+                          "type": [
+                            "integer",
+                            "null"
+                          ]
+                        },
+                        "wall_gap_p10_mm": {
+                          "maximum": 500,
+                          "minimum": 0,
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "visible_count_est",
+                        "wall_gap_p10_mm",
+                        "neighbor_gap_p10_mm",
+                        "pile_height_p90_mm",
+                        "valid_depth_fraction"
+                      ],
+                      "type": "object"
+                    },
+                    "first_ok": {
+                      "type": "boolean"
+                    },
+                    "full_ok": {
+                      "type": "boolean"
+                    },
+                    "requested_counts": {
+                      "items": {
+                        "maximum": 2,
+                        "minimum": 1,
+                        "type": "integer"
+                      },
+                      "maxItems": 2,
+                      "minItems": 2,
+                      "type": "array"
+                    }
+                  },
+                  "required": [
+                    "requested_counts",
+                    "features",
+                    "full_ok",
+                    "first_ok",
+                    "elapsed_s"
+                  ],
+                  "type": "object"
+                },
+                "maxItems": 5,
+                "minItems": 0,
+                "type": "array"
+              },
+              "first_ok": {
+                "maximum": 5,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "full_ok": {
+                "maximum": 5,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "median_elapsed_s": {
+                "maximum": 180.001,
+                "minimum": 0,
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "n": {
+                "enum": [
+                  0,
+                  1,
+                  3,
+                  5
+                ]
+              }
+            },
+            "required": [
+              "n",
+              "full_ok",
+              "first_ok",
+              "median_elapsed_s",
+              "cases"
+            ],
+            "type": "object"
+          },
+          "goal": {
+            "const": "sort_then_clear"
+          },
+          "hard_checks": {
+            "const": []
+          },
+          "interface": {
+            "const": "bin_order.v1"
+          },
+          "recovery": {
+            "additionalProperties": false,
+            "properties": {
+              "rearrange": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              "reobserve": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              "retry_same": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              "switch_target": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "retry_same",
+              "switch_target",
+              "reobserve",
+              "rearrange"
+            ],
+            "type": "object"
+          },
+          "requires": {
+            "items": {
+              "enum": [
+                "rgb",
+                "depth",
+                "clouds",
+                "env",
+                "target",
+                "q",
+                "cmd",
+                "calib",
+                "order",
+                "events",
+                "t",
+                "stamp"
+              ]
+            },
+            "maxItems": 12,
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "slot": {
+            "maximum": 31,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "slot",
+          "interface",
+          "goal",
+          "requires",
+          "hard_checks",
+          "applicability_claims",
+          "recovery",
+          "evidence"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "minItems": 0,
+      "type": "array"
+    },
+    "mode": {
+      "enum": [
+        "card_only",
+        "calibrated"
+      ]
+    },
+    "observation": {
+      "additionalProperties": false,
+      "properties": {
+        "age_ms": {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        "cmd_rad": {
+          "items": {
+            "maximum": 6.4,
+            "minimum": -6.4,
+            "type": "number"
+          },
+          "maxItems": 19,
+          "minItems": 19,
+          "type": "array"
+        },
+        "neighbor_gap_p10_mm": {
+          "maximum": 500,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pile_height_p90_mm": {
+          "maximum": 500,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "profile": {
+          "const": "xarm7_xhand_v1"
+        },
+        "q_rad": {
+          "items": {
+            "maximum": 6.4,
+            "minimum": -6.4,
+            "type": "number"
+          },
+          "maxItems": 19,
+          "minItems": 19,
+          "type": "array"
+        },
+        "valid_depth_fraction": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "visible_count_est": {
+          "maximum": 64,
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "wall_gap_p10_mm": {
+          "maximum": 500,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "visible_count_est",
+        "wall_gap_p10_mm",
+        "neighbor_gap_p10_mm",
+        "pile_height_p90_mm",
+        "valid_depth_fraction",
+        "profile",
+        "age_ms",
+        "q_rad",
+        "cmd_rad"
+      ],
+      "type": "object"
+    },
+    "order": {
+      "additionalProperties": false,
+      "properties": {
+        "goal": {
+          "const": "sort_then_clear"
+        },
+        "remaining_s": {
+          "maximum": 180,
+          "minimum": 0,
+          "type": "number"
+        },
+        "requested_counts": {
+          "items": {
+            "maximum": 2,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "total_count_if_public": {
+          "const": 8
+        }
+      },
+      "required": [
+        "requested_counts",
+        "goal",
+        "remaining_s",
+        "total_count_if_public"
+      ],
+      "type": "object"
+    },
+    "phase": {
+      "const": "before_first_action"
+    },
+    "schema": {
+      "const": "cap.dispatch.v1"
+    }
+  },
+  "required": [
+    "schema",
+    "phase",
+    "mode",
+    "calibration_k",
+    "order",
+    "observation",
+    "candidates"
+  ],
+  "type": "object"
+}

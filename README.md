@@ -1,5 +1,11 @@
 # 单臂 XHand 能独立完成哪些工单？
 
+## 散料分装与连续清箱 · 执行前选择控制程序
+
+[工单 A 调度实验](dispatch-a/README.md) · [中文报告](dispatch-a/报告.md) · [核心代码与复算](dispatch-a/RUN.md) · [数据表](dispatch-a/report/README.md)
+
+六份冻结程序在八个独立物料堆上完成了 48/48 局。混合库网络每次都选训练池最佳固定程序，平均 59.81 秒。每份程序校准三次后，直接统计和近邻都达到平均 54.45 秒。此处工单 A 指散料分装与连续清箱，与首轮档案取阅分开统计。
+
 ## 四项工单复核与跨仿真交付
 
 [核心代码和运行说明](cross-sim/README.md) · [一页摘要](cross-sim/delivery/一页摘要.md) · [交付复核](cross-sim/delivery/交付复核.md) · [数据汇总](cross-sim/delivery/复核/复核矩阵.csv) · [上轮四问复核](cross-sim/audit/四问复核.md)

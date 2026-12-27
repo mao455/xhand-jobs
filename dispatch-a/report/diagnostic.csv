@@ -1,0 +1,4 @@
+lib,n,passes,union,best,space,discord,comparisons,identical,opposite,uniform_expected,oracle_success_s
+seen,8,"{'AG1n1': 8, 'AR1n1': 8, 'AG1n2': 8, 'AR1n2': 8}",8,8,0,0,48,0,0,8.0,59.772916666666674
+new,8,"{'AG1n3': 8, 'AR1n3': 8}",8,8,0,0,8,0,0,8.0,54.45
+mixed,8,"{'AG1n1': 8, 'AR1n1': 8, 'AG1n2': 8, 'AR1n2': 8, 'AG1n3': 8, 'AR1n3': 8}",8,8,0,0,120,0,0,8.0,54.45

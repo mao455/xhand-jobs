@@ -1,0 +1,34 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "confidence": {
+      "const": "unknown"
+    },
+    "decision": {
+      "const": "run"
+    },
+    "reason_codes": {
+      "items": {
+        "enum": [
+          "tie",
+          "timeout"
+        ]
+      },
+      "maxItems": 1,
+      "minItems": 0,
+      "type": "array"
+    },
+    "slot": {
+      "maximum": 31,
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "slot",
+    "decision",
+    "confidence",
+    "reason_codes"
+  ],
+  "type": "object"
+}
